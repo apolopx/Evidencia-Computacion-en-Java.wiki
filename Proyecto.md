@@ -1,5 +1,6 @@
 ![diagrama](https://github.com/user-attachments/assets/481e64dd-a1f4-473a-80ce-3954581b1fe8)
-(diagrama de flujo inicial del proyecto)
+
+_(diagrama de flujo inicial del proyecto)_
 
 El programa final cuenta con 6 clases:
 
